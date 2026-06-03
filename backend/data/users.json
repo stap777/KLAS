@@ -1,0 +1,34 @@
+[
+  {
+    "uid": "user-1780508493000-690",
+    "email": "teacher@example.com",
+    "password": "cde383eee8ee7a4400adf7a15f716f179a2eb97646b37e089eb8d6d04e663416",
+    "role": "teacher",
+    "name": "Mr. Smith",
+    "createdAt": "2026-06-03T17:41:33.002Z"
+  },
+  {
+    "uid": "user-1780508643368-717",
+    "email": "jonh@gmail.com",
+    "password": "bb472edb86809a761936d90c70aeb4346618aa71da7a00c16e334863499108fd",
+    "role": "teacher",
+    "name": "jonh",
+    "createdAt": "2026-06-03T17:44:03.368Z"
+  },
+  {
+    "uid": "user-1780508731943-597",
+    "email": "tanishq@gmail.com",
+    "password": "6bf6072410b707222f1bf2b4c412ac1a1a0b8917ce02201ee57babe1a1e2acc9",
+    "role": "student",
+    "name": "tanishq",
+    "createdAt": "2026-06-03T17:45:31.944Z"
+  },
+  {
+    "uid": "user-1780508926411-23",
+    "email": "rohan@gmail.com",
+    "password": "175fe25e87635a040e8e2177232def9001bf05d757cee3848ecc112006426091",
+    "role": "teacher",
+    "name": "rohan",
+    "createdAt": "2026-06-03T17:48:46.411Z"
+  }
+]

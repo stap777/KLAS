@@ -1,0 +1,20 @@
+🟦 Java Test Content
+Java is a high-level, object-oriented programming language developed by Sun Microsystems. 
+Java is platform independent because Java programs run on the Java Virtual Machine (JVM). 
+Key features of Java include encapsulation, inheritance, polymorphism, and abstraction. 
+The extends keyword is used for inheritance in Java.
+🟩 DBMS Test Content
+A Database Management System (DBMS) is software used to manage databases. 
+SQL is the standard language used for querying databases. 
+A primary key uniquely identifies each record in a table. 
+Normalization helps reduce data redundancy and improves database efficiency.
+🟨 Networking Test Content
+Computer networks allow devices to communicate with each other. 
+IP stands for Internet Protocol and is used for addressing devices on a network. 
+Routers are networking devices that forward packets between networks. 
+Switches are used to connect devices within the same local network.
+🟪 AI / ML Test Content
+Artificial Intelligence enables machines to simulate human intelligence. 
+Machine Learning is a subset of AI where systems learn from data. 
+Supervised learning uses labeled datasets to train models. 
+Common machine learning applications include recommendation systems and image recognition.

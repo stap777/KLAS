@@ -1,0 +1,34 @@
+{
+  "mock-1780507690719_1780507671029": {
+    "userId": "mock-1780507690719",
+    "quizId": "1780507671029",
+    "progress": 100,
+    "status": "attempted",
+    "lastScore": 40,
+    "updatedAt": "2026-06-03T17:28:29.906Z"
+  },
+  "user-1780508731943-597_1780508699739": {
+    "userId": "user-1780508731943-597",
+    "quizId": "1780508699739",
+    "progress": 100,
+    "status": "attempted",
+    "lastScore": 20,
+    "updatedAt": "2026-06-03T19:17:56.826Z"
+  },
+  "user-1780508731943-597_1780508965053": {
+    "userId": "user-1780508731943-597",
+    "quizId": "1780508965053",
+    "progress": 100,
+    "status": "attempted",
+    "lastScore": 40,
+    "updatedAt": "2026-06-03T17:51:25.017Z"
+  },
+  "user-1780508731943-597_1780507671029": {
+    "userId": "user-1780508731943-597",
+    "quizId": "1780507671029",
+    "progress": 100,
+    "status": "attempted",
+    "lastScore": 40,
+    "updatedAt": "2026-06-03T18:02:01.359Z"
+  }
+}

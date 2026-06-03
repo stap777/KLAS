@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-surface-raised: var(--bg-surface-raised);
+  --color-surface-elevated: var(--bg-surface-elevated);
+  --color-border: var(--border-color);
+  --color-text-main: var(--text-main);
+  --color-text-muted: var(--text-muted);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --shadow-soft: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+  --shadow-subtle: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+@layer base {
+
+  :root {
+    --bg-canvas: #09090b;
+    --bg-surface: #18181b;
+    --bg-surface-raised: #27272a;
+    --bg-surface-elevated: #3f3f46;
+    --border-color: #27272a;
+    --text-main: #fafafa;
+    --text-muted: #a1a1aa;
+    --accent: #ffffff;
+    --accent-hover: #e4e4e7;
+  }
+
+  body {
+    @apply bg-canvas text-text-main font-sans antialiased transition-colors duration-300;
+  }
+
+  /* Custom minimal Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-border rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-text-muted;
+  }
+}
+
+@layer components {
+  .card-base {
+    @apply bg-canvas/95 dark:bg-zinc-900/60 border border-border rounded-[2rem] shadow-soft backdrop-blur-xl transition-all duration-300;
+  }
+
+  .card-hover {
+    @apply hover:shadow-2xl hover:border-accent/30 hover:-translate-y-1;
+  }
+
+  .nav-item {
+    @apply flex items-center justify-center w-11 h-11 rounded-full text-text-muted hover:bg-surface hover:text-text-main transition-all duration-200;
+  }
+
+  .nav-item-active {
+    @apply bg-accent text-canvas shadow-soft;
+  }
+
+  .heading-hero {
+    @apply font-black text-text-main uppercase tracking-tight;
+  }
+
+  .heading-section {
+    @apply font-extrabold text-text-main uppercase tracking-wider;
+  }
+}

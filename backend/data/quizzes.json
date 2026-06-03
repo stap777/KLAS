@@ -1,0 +1,274 @@
+[
+  {
+    "id": "1780507671029",
+    "title": "javac implementation and how i... Quiz",
+    "questions": [
+      {
+        "id": 1780507661213.7634,
+        "question": "What is the primary function of the `javac` tool in the Java development process?",
+        "options": [
+          "To execute compiled Java bytecode on the JVM.",
+          "To translate Java source code (`.java` files) into Java bytecode (`.class` files).",
+          "To interpret Java source code directly without compilation.",
+          "To manage and deploy Java applications to a server."
+        ],
+        "answer": "To translate Java source code (`.java` files) into Java bytecode (`.class` files)."
+      },
+      {
+        "id": 1780507661213.4075,
+        "question": "Which of the following components is `javac` an integral part of?",
+        "options": [
+          "Java Runtime Environment (JRE)",
+          "Java Virtual Machine (JVM)",
+          "Java Development Kit (JDK)",
+          "Java Application Server (JAS)"
+        ],
+        "answer": "Java Development Kit (JDK)"
+      },
+      {
+        "id": 1780507661213.6353,
+        "question": "What is the typical file extension of the output produced by the `javac` compiler?",
+        "options": [
+          ".exe",
+          ".jar",
+          ".class",
+          ".zip"
+        ],
+        "answer": ".class"
+      },
+      {
+        "id": 1780507661213.728,
+        "question": "How does the functionality of `javac` differ from the `java` command?",
+        "options": [
+          "`javac` is used for debugging, while `java` is for compiling.",
+          "`javac` compiles source code, while `java` executes compiled bytecode.",
+          "Both `javac` and `java` are used for executing Java applications.",
+          "`javac` manages project dependencies, while `java` optimizes code."
+        ],
+        "answer": "`javac` compiles source code, while `java` executes compiled bytecode."
+      },
+      {
+        "id": 1780507661213.5688,
+        "question": "Which phase of a Java program's lifecycle does `javac` primarily handle?",
+        "options": [
+          "Runtime execution",
+          "Deployment",
+          "Compilation",
+          "Debugging"
+        ],
+        "answer": "Compilation"
+      }
+    ],
+    "subject": "Java Compilation",
+    "createdAt": "2026-06-03T17:27:51.029Z",
+    "createdBy": {
+      "uid": "mock-1",
+      "name": "Dr. Alan Miller",
+      "role": "teacher"
+    }
+  },
+  {
+    "id": "1780507671409",
+    "title": "javac implementation and how i... Quiz",
+    "questions": [
+      {
+        "id": 1780507661213.7634,
+        "question": "What is the primary function of the `javac` tool in the Java development process?",
+        "options": [
+          "To execute compiled Java bytecode on the JVM.",
+          "To translate Java source code (`.java` files) into Java bytecode (`.class` files).",
+          "To interpret Java source code directly without compilation.",
+          "To manage and deploy Java applications to a server."
+        ],
+        "answer": "To translate Java source code (`.java` files) into Java bytecode (`.class` files)."
+      },
+      {
+        "id": 1780507661213.4075,
+        "question": "Which of the following components is `javac` an integral part of?",
+        "options": [
+          "Java Runtime Environment (JRE)",
+          "Java Virtual Machine (JVM)",
+          "Java Development Kit (JDK)",
+          "Java Application Server (JAS)"
+        ],
+        "answer": "Java Development Kit (JDK)"
+      },
+      {
+        "id": 1780507661213.6353,
+        "question": "What is the typical file extension of the output produced by the `javac` compiler?",
+        "options": [
+          ".exe",
+          ".jar",
+          ".class",
+          ".zip"
+        ],
+        "answer": ".class"
+      },
+      {
+        "id": 1780507661213.728,
+        "question": "How does the functionality of `javac` differ from the `java` command?",
+        "options": [
+          "`javac` is used for debugging, while `java` is for compiling.",
+          "`javac` compiles source code, while `java` executes compiled bytecode.",
+          "Both `javac` and `java` are used for executing Java applications.",
+          "`javac` manages project dependencies, while `java` optimizes code."
+        ],
+        "answer": "`javac` compiles source code, while `java` executes compiled bytecode."
+      },
+      {
+        "id": 1780507661213.5688,
+        "question": "Which phase of a Java program's lifecycle does `javac` primarily handle?",
+        "options": [
+          "Runtime execution",
+          "Deployment",
+          "Compilation",
+          "Debugging"
+        ],
+        "answer": "Compilation"
+      }
+    ],
+    "subject": "Java Compilation",
+    "createdAt": "2026-06-03T17:27:51.409Z",
+    "createdBy": {
+      "uid": "mock-1",
+      "name": "Dr. Alan Miller",
+      "role": "teacher"
+    }
+  },
+  {
+    "id": "1780508699739",
+    "title": "ceramic utensils and its makin... Quiz",
+    "questions": [
+      {
+        "id": 1780508688587.2854,
+        "question": "What is the primary raw material used in the making of ceramic utensils?",
+        "options": [
+          "Metal alloy",
+          "Polymer resin",
+          "Clay",
+          "Glass powder"
+        ],
+        "answer": "Clay"
+      },
+      {
+        "id": 1780508688587.8381,
+        "question": "Which process involves heating shaped clay to high temperatures in a kiln to harden it into a durable ceramic object?",
+        "options": [
+          "Casting",
+          "Drying",
+          "Firing",
+          "Molding"
+        ],
+        "answer": "Firing"
+      },
+      {
+        "id": 1780508688587.7275,
+        "question": "What is the term for unfired clay objects that are completely dry and extremely fragile, before their first firing?",
+        "options": [
+          "Bisque-ware",
+          "Glaze-ware",
+          "Greenware",
+          "Finished ware"
+        ],
+        "answer": "Greenware"
+      },
+      {
+        "id": 1780508688587.6973,
+        "question": "What is the main purpose of applying glaze to ceramic utensils?",
+        "options": [
+          "To increase their weight",
+          "To make them more flexible",
+          "To make them waterproof, hygienic, and decorative",
+          "To improve their electrical conductivity"
+        ],
+        "answer": "To make them waterproof, hygienic, and decorative"
+      },
+      {
+        "id": 1780508688590.2961,
+        "question": "Which common technique involves shaping clay on a rotating platform to create symmetrical forms like bowls and plates?",
+        "options": [
+          "Slab building",
+          "Coiling",
+          "Pinching",
+          "Potter's wheel (throwing)"
+        ],
+        "answer": "Potter's wheel (throwing)"
+      }
+    ],
+    "subject": "Ceramics & Art",
+    "createdAt": "2026-06-03T17:44:59.739Z",
+    "createdBy": {
+      "uid": "mock-1",
+      "name": "Prof. Sarah Connor",
+      "role": "teacher"
+    }
+  },
+  {
+    "id": "1780508965053",
+    "title": "cosmos theory how universe wor... Quiz",
+    "questions": [
+      {
+        "id": 1780508953307.5098,
+        "question": "Which theory describes the universe's origin as an extremely hot, dense point that rapidly expanded?",
+        "options": [
+          "Steady State Theory",
+          "Big Crunch Theory",
+          "Big Bang Theory",
+          "Oscillating Universe Theory"
+        ],
+        "answer": "Big Bang Theory"
+      },
+      {
+        "id": 1780508953307.6455,
+        "question": "What observational evidence supports the idea that the universe is expanding?",
+        "options": [
+          "The constant size of galaxies",
+          "The redshift of distant galaxies",
+          "The blue shift of nearby stars",
+          "The uniform distribution of planets"
+        ],
+        "answer": "The redshift of distant galaxies"
+      },
+      {
+        "id": 1780508953308.7075,
+        "question": "What mysterious component is thought to make up roughly 27% of the universe's mass-energy content and does not emit or absorb light?",
+        "options": [
+          "Normal Matter",
+          "Dark Energy",
+          "Antimatter",
+          "Dark Matter"
+        ],
+        "answer": "Dark Matter"
+      },
+      {
+        "id": 1780508953308.8137,
+        "question": "What is the Cosmic Microwave Background (CMB) radiation considered to be?",
+        "options": [
+          "Radiation from black holes",
+          "Residual heat from the Big Bang",
+          "Light from the first stars",
+          "Energy released during galaxy formation"
+        ],
+        "answer": "Residual heat from the Big Bang"
+      },
+      {
+        "id": 1780508953308.296,
+        "question": "What force is currently believed to be responsible for the accelerating expansion of the universe?",
+        "options": [
+          "Gravity",
+          "Electromagnetism",
+          "Strong Nuclear Force",
+          "Dark Energy"
+        ],
+        "answer": "Dark Energy"
+      }
+    ],
+    "subject": "Astronomy",
+    "createdAt": "2026-06-03T17:49:25.053Z",
+    "createdBy": {
+      "uid": "mock-1",
+      "name": "Dr. Neil Tyson",
+      "role": "teacher"
+    }
+  }
+]

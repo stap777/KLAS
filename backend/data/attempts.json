@@ -1,0 +1,47 @@
+[
+  {
+    "score": 40,
+    "correctCount": 2,
+    "total": 5,
+    "quizId": "1780507671029",
+    "userId": "mock-1780507690719",
+    "userName": "sefiu",
+    "submittedAt": "2026-06-03T17:28:29.901Z"
+  },
+  {
+    "score": 80,
+    "correctCount": 4,
+    "total": 5,
+    "quizId": "1780508699739",
+    "userId": "user-1780508731943-597",
+    "userName": "tanishq",
+    "submittedAt": "2026-06-03T17:46:53.869Z"
+  },
+  {
+    "score": 40,
+    "correctCount": 2,
+    "total": 5,
+    "quizId": "1780508965053",
+    "userId": "user-1780508731943-597",
+    "userName": "tanishq",
+    "submittedAt": "2026-06-03T17:51:25.014Z"
+  },
+  {
+    "score": 40,
+    "correctCount": 2,
+    "total": 5,
+    "quizId": "1780507671029",
+    "userId": "user-1780508731943-597",
+    "userName": "tanishq",
+    "submittedAt": "2026-06-03T18:02:01.350Z"
+  },
+  {
+    "score": 20,
+    "correctCount": 1,
+    "total": 5,
+    "quizId": "1780508699739",
+    "userId": "user-1780508731943-597",
+    "userName": "tanishq",
+    "submittedAt": "2026-06-03T19:17:56.805Z"
+  }
+]
